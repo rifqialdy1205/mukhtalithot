@@ -338,3 +338,8 @@ if(localStorage.getItem("modeGelap") === "1"){
   document.getElementById("tombolGelap").innerText = "☀️ Terang";
     }
     tampilSyakal();
+function gantiMode() {
+  document.body.classList.toggle('dark');
+  const btn = document.getElementById('tombolGelap');
+  btn.textContent = document.body.classList.contains('dark') ? '☀️ Terang' : '🌙 Gelap';
+}

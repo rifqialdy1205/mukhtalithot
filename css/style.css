@@ -58,3 +58,15 @@ button.dipilih .kecil { color: white !important; }
     body.dark button { background: white !important; color: black !important; }
 body.dark button:active, body.dark button.dipilih { background: #145a32 !important; color: white !important; }
 button:active, button.dipilih { background: #145a32 !important; color: white !important; transform: scale(0.97); }
+body.dark { background: #121212; color: #eee; }
+body.dark .container { background: #1e1e1e; }
+#tombolGelap { position: fixed; top: 12px; left: 12px; z-index: 99; padding: 8px 14px; border-radius: 20px; border: none; cursor: pointer; }
+
+body.dark .card, body.dark .kitab, body.dark .item { background: #fff !important; color: #222 !important; }
+body.dark a { color: #4da3ff !important; }
+body.dark .container, body.dark .container * { color: #f5f5f5 !important; background-color: #1e1e1e !important; }
+body.dark a { color: #8ecbff !important; }
+body.dark .card, body.dark .ibarat, body.dark .intro, body.dark .ringkasan { background: #222 !important; color: #f5f5f5 !important; border: 1px solid #444 !important; }
+body.dark .card *, body.dark .ibarat * { color: #f5f5f5 !important; }
+body.dark .container .card *, body.dark .container .ibarat *, body.dark .container .label-tengah, body.dark .container .arab { color: #ffffff !important; background: transparent !important; }
+body.dark .container .card { background: #222222 !important; }
