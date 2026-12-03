@@ -1,0 +1,60 @@
+* { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; padding: 15px; background: #f0f4f0; color: #222; }
+    .container { width: 100%; max-width: 750px; margin: auto; }
+    h2 { text-align: center; font-size: 24px; line-height: 1.8; margin-bottom: 20px; }
+    button { width: 100%; padding: 14px; margin-top: 10px; font-size: 18px; line-height: 1.8; font-family: Arial, sans-serif; border: 2px solid #1a5c2e; border-radius: 12px; background: white; color: #222; cursor: pointer; transition: 0.2s; }
+    button:hover { background: #e7f0e7; }
+    button.dipilih { background: #1a5c2e !important; color: white !important; }
+    button.dipilih .kecil { color: #d6ffd6; }
+    body.dark button.dipilih { background: #1a5c2e !important; color: white !important; }
+    button:focus-visible { outline: 3px solid #75a982; outline-offset: 2px; }
+    .back { background: #eee; border-color: #999; font-size: 15px; }
+    .kecil { display: block; margin-top: 4px; font-size: 15px; color: #555; }
+    .tarif { background: #fff8d6; border: 1px solid #e0c800; border-radius: 10px; padding: 12px; margin-top: 10px; text-align: center; font-size: 17px; line-height: 1.8; color: #444; }
+    .card { background: white; padding: 16px; margin-top: 15px; border-radius: 12px; border-right: 6px solid #1a5c2e; text-align: center; overflow-wrap: anywhere; }
+    .card.aqim { border-right-color: #c00; }
+    .ringkasan { font-size: 19px; font-weight: bold; line-height: 2; color: #1a5c2e; background: #f0f4f0; padding: 12px; border-radius: 10px; }
+    .jawaban-besar { font-size: 26px; font-weight: bold; line-height: 1.8; margin: 16px 0; }
+    .card.aqim .jawaban-besar { color: #c00; }
+    .card:not(.aqim) .jawaban-besar { color: #1a5c2e; }
+    .label-tengah { display: block; margin-top: 18px; font-size: 18px; font-weight: bold; color: #1a5c2e; }
+    .tombol-intro { width: auto; padding: 7px 16px; font-size: 15px; margin: 0 auto 10px auto; display: block; background: #1a5c2e; color: white; border-color: #1a5c2e; }
+    .tombol-intro:hover { background: #14501f; }
+    .intro { text-align: center; }
+    .intro p { text-align: center; }
+    .tabel-intro { margin: 8px auto; }
+    .intro p { direction: ltr; text-align: center; }
+    .intro .arab-intro { direction: rtl; }
+    .intro .judul-intro { direction: rtl; }
+    .ibarat { background: #f9f9f9; padding: 12px; border-radius: 8px; margin-top: 6px; font-size: 18px; line-height: 2; white-space: pre-line; text-align: center; }
+    @media (max-width: 480px) {
+      body { padding: 10px; }
+      h2 { font-size: 21px; }
+      button { font-size: 16px; padding: 12px; }
+      .ringkasan { font-size: 17px; }
+      .jawaban-besar { font-size: 23px; }
+      .ibarat { font-size: 17px; }
+    }
+    /* ===== MODE GELAP ===== */
+body.dark { background: #121212; color: #eee; }
+body.dark .card { background: #1e1e1e; color: #eee; }
+body.dark button { background: #2a2a2a; color: #eee; border-color: #4a7a5a; }
+body.dark button:active { background: #1a5c2e; color: white; }
+body.dark .tarif { background: #2a2600; color: #eee; border-color: #a08c00; }
+body.dark .ringkasan { background: #1e2a22; color: #8fd6a0; }
+body.dark .ibarat { background: #242424; color: #eee; }
+body.dark .back { background: #333; border-color: #777; color: #eee; }
+body.dark .kecil { color: #aaa; }
+
+#tombolGelap {
+  width: auto; padding: 6px 14px; font-size: 14px;
+  position: fixed; top: 10px; left: 10px; z-index: 999;
+  border-radius: 20px;
+}
+    button { background: white !important; color: black !important; }
+button:active { background: #145a32 !important; color: white !important; }
+button.dipilih { background: #145a32 !important; color: white !important; }
+button.dipilih .kecil { color: white !important; }
+    body.dark button { background: white !important; color: black !important; }
+body.dark button:active, body.dark button.dipilih { background: #145a32 !important; color: white !important; }
+button:active, button.dipilih { background: #145a32 !important; color: white !important; transform: scale(0.97); }
